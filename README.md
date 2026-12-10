@@ -11,6 +11,7 @@
 | Debian / Ubuntu | `vra-linux-amd64.deb` |
 | RHEL / Fedora | `vra-linux-amd64.rpm` |
 | macOS Apple Silicon | `vra-darwin-arm64` |
+| macOS Intel | `vra-darwin-amd64` |
 | Windows x86-64 | `vra-windows-amd64.exe` |
 
 ```bash
