@@ -2,7 +2,7 @@
 
 **Vulnerability Remediation Automation by Rebellis.** VRA+ scans code, dependencies, containers and infrastructure, then opens pull or merge requests with fixes verified by your own build. Optional AI, with your own API key or a local model, fixes what rules can't.
 
-- Get started in 10 minutes: https://vra-plus.io/getting-started.html
+- Get started in minutes: https://vra-plus.io/getting-started.html
 - Website: https://vra-plus.io
 - Downloads: [latest release](https://github.com/gboie/vra-plus/releases/latest)
 
